@@ -1,0 +1,13 @@
+○ clamav-daemon.service - Clam AntiVirus userspace daemon
+     Loaded: loaded (]8;;file://kali/usr/lib/systemd/system/clamav-daemon.service\/usr/lib/systemd/system/clamav-daemon.service]8;;\; [0;1;32menabled[0m; preset: [0;1;38:5:185mdisabled[0m)
+    Drop-In: /etc/systemd/system/clamav-daemon.service.d
+             └─]8;;file://kali/etc/systemd/system/clamav-daemon.service.d/extend.conf\extend.conf]8;;\
+     Active: inactive (dead)
+TriggeredBy: ○ clamav-daemon.socket
+  Condition: start [0;1;38:5:185mcondition unmet[0m at Mon 2025-09-01 12:19:39 EDT; 4s ago
+             └─ ConditionPathExistsGlob=/var/lib/clamav/daily.{c[vl]d,inc} was not met
+       Docs: ]8;;man:clamd(8)\man:clamd(8)]8;;\
+             ]8;;man:clamd.conf(5)\man:clamd.conf(5)]8;;\
+             ]8;;https://docs.clamav.net/\https://docs.clamav.net/]8;;\
+
+Sep 01 12:19:39 kali systemd[1]: clamav-daemon.service - Clam AntiVirus userspace daemon was skipped because of an unmet condition check (ConditionPathExistsGlob=/var/lib/clamav/daily.{c[vl]d,inc}).

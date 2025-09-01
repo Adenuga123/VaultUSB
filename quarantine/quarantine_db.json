@@ -1,0 +1,58 @@
+{
+  "131f95c51cc819465fa1797f6ccacf9d494aaaff46fa3eac73ae63ffbdfd8267": {
+    "original_path": "/home/kali/testusb/eicar.com",
+    "quarantined_path": "/home/kali/Desktop/vaultusb/quarantine/20250901_123654_131f95c51cc819465fa1797f6ccacf9d494aaaff46fa3eac73ae63ffbdfd8267_eicar.com",
+    "file_hash": "131f95c51cc819465fa1797f6ccacf9d494aaaff46fa3eac73ae63ffbdfd8267",
+    "reason": "ClamAV: File path check failure: Permission denied. ERROR /home/kali/testusb/eicar.com: File path check failure: Permission denied.",
+    "timestamp": "2025-09-01T12:36:54.754883",
+    "size": 69
+  },
+  "017dc0f543e1154d340003ab9ef6e17b1b5b7fb8f507aa77409ea2a7ffd11445": {
+    "original_path": "/media/root/BCE4-F43B/System Volume Information/WPSettings.dat",
+    "quarantined_path": "/home/kali/Desktop/vaultusb/quarantine/20250901_123903_017dc0f543e1154d340003ab9ef6e17b1b5b7fb8f507aa77409ea2a7ffd11445_WPSettings.dat",
+    "file_hash": "017dc0f543e1154d340003ab9ef6e17b1b5b7fb8f507aa77409ea2a7ffd11445",
+    "reason": "ClamAV: File path check failure: Permission denied. ERROR /media/root/BCE4-F43B/System Volume Information/WPSettings.dat: File path check failure: Permission denied.",
+    "timestamp": "2025-09-01T12:39:03.465698",
+    "size": 12
+  },
+  "7eb5987701294d794918c59efbd2fda5600ec06d60371a2aa23ea61fa1e562f1": {
+    "original_path": "/media/root/BCE4-F43B/System Volume Information/IndexerVolumeGuid",
+    "quarantined_path": "/home/kali/Desktop/vaultusb/quarantine/20250901_123903_7eb5987701294d794918c59efbd2fda5600ec06d60371a2aa23ea61fa1e562f1_IndexerVolumeGuid",
+    "file_hash": "7eb5987701294d794918c59efbd2fda5600ec06d60371a2aa23ea61fa1e562f1",
+    "reason": "ClamAV: File path check failure: Permission denied. ERROR /media/root/BCE4-F43B/System Volume Information/IndexerVolumeGuid: File path check failure: Permission denied.",
+    "timestamp": "2025-09-01T12:39:03.519013",
+    "size": 76
+  },
+  "12bb3f65e93e32f034283116d775440889ee6a9fbe2bec2edeb8fcca5734569b": {
+    "original_path": "/media/root/F202-6F23/Fast & Furious Spy Racers S01E01 - Born a Toretto (NetNaija.com).mp4",
+    "quarantined_path": "/home/kali/Desktop/vaultusb/quarantine/20250901_123912_12bb3f65e93e32f034283116d775440889ee6a9fbe2bec2edeb8fcca5734569b_Fast & Furious Spy Racers S01E01 - Born a Toretto (NetNaija.com).mp4",
+    "file_hash": "12bb3f65e93e32f034283116d775440889ee6a9fbe2bec2edeb8fcca5734569b",
+    "reason": "ClamAV: File path check failure: Permission denied.",
+    "timestamp": "2025-09-01T12:39:15.762881",
+    "size": 61550236
+  },
+  "e65df3f4463ddd8c103f090aa1d1c633b5e3d2dd769d0a7fc5817b6defb28860": {
+    "original_path": "/media/root/F202-6F23/Hospital.ship.S01E14.(NKIRI.COM).ncionsiocnsidcioc.mkv",
+    "quarantined_path": "/home/kali/Desktop/vaultusb/quarantine/20250901_123925_e65df3f4463ddd8c103f090aa1d1c633b5e3d2dd769d0a7fc5817b6defb28860_Hospital.ship.S01E14.(NKIRI.COM).ncionsiocnsidcioc.mkv",
+    "file_hash": "e65df3f4463ddd8c103f090aa1d1c633b5e3d2dd769d0a7fc5817b6defb28860",
+    "reason": "ClamAV: File path check failure: Permission denied.",
+    "timestamp": "2025-09-01T12:39:29.179886",
+    "size": 102011209
+  },
+  "f0c4ae9175564c90568f29fce88f62dba5b8444f24466bc518195cd71008c02f": {
+    "original_path": "/media/root/F202-6F23/System Volume Information/IndexerVolumeGuid",
+    "quarantined_path": "/home/kali/Desktop/vaultusb/quarantine/20250901_123929_f0c4ae9175564c90568f29fce88f62dba5b8444f24466bc518195cd71008c02f_IndexerVolumeGuid",
+    "file_hash": "f0c4ae9175564c90568f29fce88f62dba5b8444f24466bc518195cd71008c02f",
+    "reason": "ClamAV: File path check failure: Permission denied. ERROR /media/root/F202-6F23/System Volume Information/IndexerVolumeGuid: File path check failure: Permission denied.",
+    "timestamp": "2025-09-01T12:39:29.200019",
+    "size": 76
+  },
+  "1fb5862e91b22c1ebacec18b1673700c9d8c92961bf58a153700c5ecd8e930e3": {
+    "original_path": "/media/root/F202-6F23/System Volume Information/WPSettings.dat",
+    "quarantined_path": "/home/kali/Desktop/vaultusb/quarantine/20250901_123929_1fb5862e91b22c1ebacec18b1673700c9d8c92961bf58a153700c5ecd8e930e3_WPSettings.dat",
+    "file_hash": "1fb5862e91b22c1ebacec18b1673700c9d8c92961bf58a153700c5ecd8e930e3",
+    "reason": "ClamAV: File path check failure: Permission denied.",
+    "timestamp": "2025-09-01T12:39:29.219836",
+    "size": 12
+  }
+}
