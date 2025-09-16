@@ -22,11 +22,6 @@ pip install -r requirements.txt
 
 If you find NetScout useful, consider supporting its development:
 
-- **Bank Transfer**: 
-  - Account: 4219551878
-  - Bank: Zenith Bank PLC
-  - Name: Adenuga David Adeleke
-
 - **Bitcoin (BTC)**: `bc1qmgvfrvn90gxqyf4nsy96v7znhu8jazgh4wwgfs`
 
 - **Tether (USDT - TRC20)**: `TDwpWtJWViC3iiD3Eq13V2nSyVM7HHyqFU`
