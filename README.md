@@ -18,14 +18,6 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-## ❤️ Donation
-
-If you find NetScout useful, consider supporting its development:
-
-- **Bitcoin (BTC)**: `bc1qmgvfrvn90gxqyf4nsy96v7znhu8jazgh4wwgfs`
-
-- **Tether (USDT - TRC20)**: `TDwpWtJWViC3iiD3Eq13V2nSyVM7HHyqFU`
-
 
 ## 🔄 Updates
 
